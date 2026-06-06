@@ -1,0 +1,388 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 50px;
+  padding: 0 50px;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 100px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  gap: 80px;
+}
+
+.site-li {
+  list-style: none;
+  gap: 40px;
+}
+.search-box {
+  width: 577px;
+  height: 48px;
+  background: #f0f0f0;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.search-icon {
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+}
+
+.wrapper-div {
+  margin-bottom: 147px;
+}
+
+
+main li{
+  display: flex;
+  gap: 30px;
+  margin-left: 100px;
+}
+
+.images{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.images img{
+    width: 154px; 
+   
+}
+
+.container3{
+  display: flex;
+}
+
+main h2{
+  font-weight: 700;
+  font-size: 40px;
+
+}
+
+.bet2{
+  margin-left: 50px;
+}
+
+.span{
+  display: block;
+}
+.color{
+  margin-top: 40px;
+  padding-bottom: 40px;
+}
+
+.size{
+  padding-bottom: 40px;
+}
+.cart{
+  width: 300px;
+  height: 52px;
+  background-color: black;
+  color: #f0f0f0;
+  border: none;
+  border-radius: 50px;
+}
+.cla{
+  display: flex;
+  gap: 40px;
+}
+
+.otkaz{
+  display: flex;
+  gap: 314px;
+  margin-top: 40px;
+}
+
+.happy-txt{
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: 80px;
+  margin-left: 50px;
+}
+.happy-customers{
+  display: flex;
+  width: 600px;
+  height: 240px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 40px;
+}
+
+.txts{
+  justify-content: center;
+  align-items: center;
+ 
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.container1{
+  
+  gap: 40px;
+  margin-left: 40px;
+}
+
+.biiiig-wrapper{
+  display: flex;
+  margin-top: 70px;
+}
+
+.pastdagi-qator{
+  
+ margin-left: 1000px;
+ 
+  margin-top: 60px;
+}
+.load-more{
+  width: 230px;
+  height: 53px;
+  border-radius: 50px;
+  border: none;
+  background-color: black;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 650px;
+  margin-top: 36px;
+}
+
+
+.wrapper-div {
+  margin-bottom: 147px;
+}
+
+.hero-img {
+  position: relative;
+}
+
+.main-txt {
+  position: absolute;
+  z-index: 20;
+  margin-top: 150px;
+  margin-left: 100px;
+  font-weight: 700;
+  font-size: 64px;
+}
+
+.main-p {
+  position: absolute;
+  z-index: 20;
+  margin-top: 440px;
+  margin-left: 100px;
+}
+
+.shop-btn {
+  position: absolute;
+  z-index: 20;
+}
+
+.span {
+  display: block;
+}
+
+.shop-btn {
+  height: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  border-radius: 10px;
+  border: none;
+  background-color: #000000;
+  color: white;
+  margin-top: 500px;
+  margin-left: 100px;
+}
+
+.numbers {
+  position: absolute;
+  display: flex;
+  z-index: 20;
+  gap: 30px;
+  margin-top: 570px;
+  margin-left: 100px;
+}
+
+.Vector {
+  position: absolute;
+  z-index: 20;
+  right: 50px;
+  margin-top: 100px;
+}
+
+.Vector1 {
+  position: absolute;
+  z-index: 20;
+  left: 800px;
+  margin-top: 200px;
+}
+
+.line {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  width: 100%;
+  height: 100px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+}
+
+.wrapper-div {
+  margin: 0;
+  padding: 0;
+}
+
+.t {
+  align-items: center;
+  padding-bottom: 200px;
+}
+.new {
+  padding-left: 600px;
+  font-weight: 700;
+  font-size: 48px;
+  margin-top: 72px;
+}
+
+.min-wrapper {
+  display: flex;
+  gap: 30px;
+
+  margin-left: 100px;
+}
+
+.tshirts {
+  border-radius: 10px;
+}
+
+
+.big-sc {
+  min-height: 700px;
+}
+
+
+.container5{
+  margin-top: 300px;
+  margin-right: 100px;
+}
+.alsolike{
+  margin-left: 550px;
+margin-top: 40px;
+}
+
+.dnc{
+  font-weight: 700;
+  size: 48px;
+}
+
+.container1{
+  display: flex ;
+  gap: 40px;
+  margin-left: 40px;
+}
+
+.line22{
+  position: relative;
+  margin-top: 100px;
+  display: flex;
+  width: 1240px;
+  height: 180px;
+  background-color: black;
+  color: #F0F0F0;
+  border-radius: 10px;
+  margin-left: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.line2-h2{
+  position: absolute;
+left: 20px;
+  color: white;
+margin-left: 60px;
+font-size: 40px;
+ 
+}
+
+.btnss{
+  position: absolute;
+  right: 50px;
+}
+
+.btn-email{
+  margin-top: 20px;
+  width: 300px;
+  height: 50px;
+  border-radius: 50px;
+  border: none;
+  background-color: #FFFFFF;
+}
+
+
+.btn-email1{
+ 
+  width: 300px;
+  height: 50px;
+  border-radius: 50px;
+  border: none;
+  background-color: #FFFFFF;
+} 
+
+
+.footer{
+  width: 100%;
+  height: 400px;
+  background-color: beige;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-bottom: 1000px;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.container7{
+  margin-left: 120px;
+  margin-top: 100px;
+}
+
+.container5{
+  padding-bottom: 150px;
+
+}
